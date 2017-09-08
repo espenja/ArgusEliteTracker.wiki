@@ -9,3 +9,4 @@ Home of ArgusEliteTracker
 * Markers on map where elites are found
 * Integration with TomTom
 * Mark who is killed either automatically or manually
+* Integration with HandyNotes marking which are killed (possible?)
