@@ -1,0 +1,10 @@
+Home of ArgusEliteTracker
+
+
+### Feature requests
+* Color indication which zone is chosen
+* Auto search for multiple search terms when only searching for specific elite
+* Ability to join a group that has been found
+* Markers on map where elites are found
+* Integration with TomTom
+* Mark who is killed either automatically or manually
