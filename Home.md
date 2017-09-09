@@ -4,6 +4,7 @@ Home of ArgusEliteTracker
 ### Feature requests
 * Color indication which zone is chosen
 * Click indication on buttons while retaining simple interface
+* Display a symbol showing which elite you have killed
 * Auto search for multiple search terms when only searching for specific elite
 * Ability to join a group that has been found
 * Markers on map where elites are found
