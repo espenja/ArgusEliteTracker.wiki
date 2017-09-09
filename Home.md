@@ -2,6 +2,8 @@ Home of ArgusEliteTracker
 
 
 ### Feature requests
+* Don't move anchor point when selecting another zone
+* Make minimap button
 * Color indication which zone is chosen
 * Click indication on buttons while retaining simple interface
 * Display a symbol showing which elite you have killed
